@@ -11,7 +11,7 @@ else:
 #Ask whether it's raining
 raining=input("Is it raining today(yes/no)?")
 if raining=="yes":
-    print("Involve in indoor activity or use an umbrella.")
+    print("Involve in an indoor activity or use an umbrella.")
 
 #Check homework time
 homeworktime=int(input("How long is your homework gonna take(min)?"))
